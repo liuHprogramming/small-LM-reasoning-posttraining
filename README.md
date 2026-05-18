@@ -215,7 +215,7 @@ PYTHONPATH=src .venv/bin/python scripts/train_rl.py \
   stable under multi-seed validation.
 - Write a short paper-style report from the existing experiment log.
 
-## CV Bullets
+## Bullets
 
 - Built a from-scratch Transformer arithmetic reasoning pipeline with
   curriculum SFT, pass@k sampling evaluation, verifier rewards, KL-regularized
