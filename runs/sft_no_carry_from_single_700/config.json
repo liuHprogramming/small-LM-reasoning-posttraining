@@ -1,0 +1,22 @@
+{
+  "seed": 0,
+  "train_examples": 8000,
+  "eval_examples": 200,
+  "max_value": 99,
+  "dataset": "two_digit_no_carry",
+  "batch_size": 16,
+  "steps": 700,
+  "lr": 0.0002,
+  "weight_decay": 0.1,
+  "grad_clip": 1.0,
+  "device": "cpu",
+  "model": {
+    "vocab_size": 256,
+    "context_length": 96,
+    "d_model": 128,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 512,
+    "dropout": 0.1
+  }
+}

@@ -1,0 +1,17 @@
+[project]
+name = "cs336-reasoning-rl-from-scratch"
+version = "0.1.0"
+description = "Controlled experiments on reasoning RL for small Transformer language models."
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4,<2.6",
+    "numpy",
+    "tqdm",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

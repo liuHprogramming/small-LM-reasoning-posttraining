@@ -1,0 +1,148 @@
+{
+  "accuracy": 0.795,
+  "correct": 159,
+  "total": 200,
+  "parse_failures": 0,
+  "samples": [
+    {
+      "question": "What is 2 + 9?",
+      "target": 11,
+      "predicted": 11,
+      "correct": true,
+      "completion": " 2 + 9 = 11.\nAnswer: 11\n"
+    },
+    {
+      "question": "What is 1 + 4?",
+      "target": 5,
+      "predicted": 5,
+      "correct": true,
+      "completion": " 1 + 4 = 5.\nAnswer: 5\n"
+    },
+    {
+      "question": "What is 1 + 7?",
+      "target": 8,
+      "predicted": 8,
+      "correct": true,
+      "completion": " 1 + 7 = 8.\nAnswer: 8\n"
+    },
+    {
+      "question": "What is 7 + 7?",
+      "target": 14,
+      "predicted": 15,
+      "correct": false,
+      "completion": " 7 + 7 = 15.\nAnswer: 15\n"
+    },
+    {
+      "question": "What is 6 + 3?",
+      "target": 9,
+      "predicted": 9,
+      "correct": true,
+      "completion": " 6 + 3 = 9.\nAnswer: 9\n"
+    },
+    {
+      "question": "What is 1 + 7?",
+      "target": 8,
+      "predicted": 8,
+      "correct": true,
+      "completion": " 1 + 7 = 8.\nAnswer: 8\n"
+    },
+    {
+      "question": "What is 0 + 6?",
+      "target": 6,
+      "predicted": 6,
+      "correct": true,
+      "completion": " 0 + 6 = 6.\nAnswer: 6\n"
+    },
+    {
+      "question": "What is 6 + 9?",
+      "target": 15,
+      "predicted": 15,
+      "correct": true,
+      "completion": " 6 + 9 = 15.\nAnswer: 15\n"
+    },
+    {
+      "question": "What is 0 + 7?",
+      "target": 7,
+      "predicted": 7,
+      "correct": true,
+      "completion": " 0 + 7 = 7.\nAnswer: 7\n"
+    },
+    {
+      "question": "What is 4 + 3?",
+      "target": 7,
+      "predicted": 7,
+      "correct": true,
+      "completion": " 4 + 3 = 7.\nAnswer: 7\n"
+    },
+    {
+      "question": "What is 9 + 1?",
+      "target": 10,
+      "predicted": 10,
+      "correct": true,
+      "completion": " 9 + 1 = 10.\nAnswer: 10\n"
+    },
+    {
+      "question": "What is 5 + 0?",
+      "target": 5,
+      "predicted": 5,
+      "correct": true,
+      "completion": " 5 + 0 = 5.\nAnswer: 5\n"
+    },
+    {
+      "question": "What is 0 + 0?",
+      "target": 0,
+      "predicted": 0,
+      "correct": true,
+      "completion": " 0 + 0 = 0.\nAnswer: 0\n"
+    },
+    {
+      "question": "What is 8 + 0?",
+      "target": 8,
+      "predicted": 8,
+      "correct": true,
+      "completion": " 8 + 0 = 8.\nAnswer: 8\n"
+    },
+    {
+      "question": "What is 6 + 3?",
+      "target": 9,
+      "predicted": 9,
+      "correct": true,
+      "completion": " 6 + 3 = 9.\nAnswer: 9\n"
+    },
+    {
+      "question": "What is 6 + 0?",
+      "target": 6,
+      "predicted": 6,
+      "correct": true,
+      "completion": " 6 + 0 = 6.\nAnswer: 6\n"
+    },
+    {
+      "question": "What is 8 + 3?",
+      "target": 11,
+      "predicted": 11,
+      "correct": true,
+      "completion": " 8 + 3 = 11.\nAnswer: 11\n"
+    },
+    {
+      "question": "What is 7 + 7?",
+      "target": 14,
+      "predicted": 15,
+      "correct": false,
+      "completion": " 7 + 7 = 15.\nAnswer: 15\n"
+    },
+    {
+      "question": "What is 8 + 3?",
+      "target": 11,
+      "predicted": 11,
+      "correct": true,
+      "completion": " 8 + 3 = 11.\nAnswer: 11\n"
+    },
+    {
+      "question": "What is 5 + 3?",
+      "target": 8,
+      "predicted": 8,
+      "correct": true,
+      "completion": " 5 + 3 = 8.\nAnswer: 8\n"
+    }
+  ]
+}

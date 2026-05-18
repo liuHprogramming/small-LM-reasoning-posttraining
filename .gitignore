@@ -1,0 +1,25 @@
+# macOS / local editor noise
+.DS_Store
+*.swp
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Model checkpoints and large binary training artifacts
+*.pt
+*.pth
+*.ckpt
+
+# Training logs can be regenerated from experiments
+train_log.jsonl
+
+# Local environment files
+.env
+.env.*
+

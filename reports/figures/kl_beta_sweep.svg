@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+  <text x="24.0" y="38.0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2424">KL-Beta Sweep</text>
+  <line x1="80" y1="370" x2="948" y2="370" stroke="#222" stroke-width="1"/>
+  <line x1="80" y1="370.0" x2="948" y2="370.0" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="374.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">0%</text>
+  <line x1="80" y1="310.4" x2="948" y2="310.4" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="314.4" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">20%</text>
+  <line x1="80" y1="250.8" x2="948" y2="250.8" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="254.8" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">40%</text>
+  <line x1="80" y1="191.2" x2="948" y2="191.2" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="195.2" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">60%</text>
+  <line x1="80" y1="131.6" x2="948" y2="131.6" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="135.6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">80%</text>
+  <line x1="80" y1="72.0" x2="948" y2="72.0" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="76.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">100%</text>
+  <rect x="151.7" y="97.6" width="42.0" height="272.4" fill="#2f6f73"/>
+  <text x="172.7" y="90.6" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">91.4%</text>
+  <rect x="203.7" y="107.8" width="42.0" height="262.2" fill="#a83f39"/>
+  <text x="224.7" y="100.8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">88.0%</text>
+  <rect x="255.7" y="78.0" width="42.0" height="292.0" fill="#4f5f99"/>
+  <text x="276.7" y="71.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">98.0%</text>
+  <text x="224.7" y="398.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2424">beta=0.02</text>
+  <rect x="441.0" y="97.0" width="42.0" height="273.0" fill="#2f6f73"/>
+  <text x="462.0" y="90.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">91.6%</text>
+  <rect x="493.0" y="104.8" width="42.0" height="265.2" fill="#a83f39"/>
+  <text x="514.0" y="97.8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">89.0%</text>
+  <rect x="545.0" y="78.0" width="42.0" height="292.0" fill="#4f5f99"/>
+  <text x="566.0" y="71.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">98.0%</text>
+  <text x="514.0" y="398.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2424">beta=0.05</text>
+  <rect x="730.3" y="97.0" width="42.0" height="273.0" fill="#2f6f73"/>
+  <text x="751.3" y="90.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">91.6%</text>
+  <rect x="782.3" y="104.8" width="42.0" height="265.2" fill="#a83f39"/>
+  <text x="803.3" y="97.8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">89.0%</text>
+  <rect x="834.3" y="72.0" width="42.0" height="298.0" fill="#4f5f99"/>
+  <text x="855.3" y="65.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">100.0%</text>
+  <text x="803.3" y="398.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2424">beta=0.10</text>
+  <rect x="80" y="420" width="14" height="14" fill="#2f6f73"/>
+  <text x="102.0" y="432.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1f2424">General</text>
+  <rect x="315" y="420" width="14" height="14" fill="#a83f39"/>
+  <text x="337.0" y="432.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1f2424">Greedy@100</text>
+  <rect x="550" y="420" width="14" height="14" fill="#4f5f99"/>
+  <text x="572.0" y="432.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1f2424">Pass@8</text>
+</svg>

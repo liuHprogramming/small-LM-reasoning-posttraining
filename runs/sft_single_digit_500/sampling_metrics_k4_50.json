@@ -1,0 +1,671 @@
+{
+  "pass_at_k": 0.9,
+  "greedy_accuracy": 0.82,
+  "mean_reward": 0.7815000000000001,
+  "parse_rate": 1.0,
+  "correct": 45,
+  "total": 50,
+  "k": 4,
+  "samples": [
+    {
+      "question": "What is 2 + 9?",
+      "target": 11,
+      "greedy_completion": " 2 + 9 = 11.\nAnswer: 11\n",
+      "greedy_predicted": 11,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 2 + 9 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 2 + 9 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 2 + 9 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 2 + 9 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 1 + 4?",
+      "target": 5,
+      "greedy_completion": " 1 + 4 = 5.\nAnswer: 5\n",
+      "greedy_predicted": 5,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 1 + 4 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 1 + 4 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 1 + 4 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 1 + 4 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 1 + 7?",
+      "target": 8,
+      "greedy_completion": " 1 + 7 = 8.\nAnswer: 8\n",
+      "greedy_predicted": 8,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 1 + 7 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 1 + 7 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 1 + 7 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 1 + 7 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 0.05,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "What is 7 + 7?",
+      "target": 14,
+      "greedy_completion": " 7 + 7 = 15.\nAnswer: 15\n",
+      "greedy_predicted": 15,
+      "greedy_correct": false,
+      "samples": [
+        {
+          "completion": " 7 + 7 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 7 + 7 = 14.\nAnswer: 14\n",
+          "predicted": 14,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 7 + 7 = 14.\nAnswer: 14\n",
+          "predicted": 14,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 7 + 7 = 14.\nAnswer: 14\n",
+          "predicted": 14,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 6 + 3?",
+      "target": 9,
+      "greedy_completion": " 6 + 3 = 9.\nAnswer: 9\n",
+      "greedy_predicted": 9,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 1 + 7?",
+      "target": 8,
+      "greedy_completion": " 1 + 7 = 8.\nAnswer: 8\n",
+      "greedy_predicted": 8,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 1 + 7 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 1 + 7 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 1 + 7 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 1 + 7 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 0 + 6?",
+      "target": 6,
+      "greedy_completion": " 0 + 6 = 6.\nAnswer: 6\n",
+      "greedy_predicted": 6,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 0 + 6 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 6 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 6 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 6 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 6 + 9?",
+      "target": 15,
+      "greedy_completion": " 6 + 9 = 15.\nAnswer: 15\n",
+      "greedy_predicted": 15,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 6 + 9 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 9 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 9 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 9 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 0 + 7?",
+      "target": 7,
+      "greedy_completion": " 0 + 7 = 7.\nAnswer: 7\n",
+      "greedy_predicted": 7,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 0 + 7 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 7 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 7 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 7 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 4 + 3?",
+      "target": 7,
+      "greedy_completion": " 4 + 3 = 7.\nAnswer: 7\n",
+      "greedy_predicted": 7,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 3 + 3 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 4 + 3 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 4 + 3 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 4 + 3 = 7.\nAnswer: 7\n",
+          "predicted": 7,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 9 + 1?",
+      "target": 10,
+      "greedy_completion": " 9 + 1 = 10.\nAnswer: 10\n",
+      "greedy_predicted": 10,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 9 + 1 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 9 + 1 = 10.\nAnswer: 10\n",
+          "predicted": 10,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 9 + 1 = 10.\nAnswer: 10\n",
+          "predicted": 10,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 9 + 1 = 10.\nAnswer: 10\n",
+          "predicted": 10,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 5 + 0?",
+      "target": 5,
+      "greedy_completion": " 5 + 0 = 5.\nAnswer: 5\n",
+      "greedy_predicted": 5,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 5 + 0 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 5 + 0 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 5 + 0 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 5 + 0 = 5.\nAnswer: 5\n",
+          "predicted": 5,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 0 + 0?",
+      "target": 0,
+      "greedy_completion": " 0 + 0 = 0.\nAnswer: 0\n",
+      "greedy_predicted": 0,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 0 + 0 = 0.\nAnswer: 0\n",
+          "predicted": 0,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 0 = 0.\nAnswer: 0\n",
+          "predicted": 0,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 0 = 0.\nAnswer: 0\n",
+          "predicted": 0,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 0 + 0 = 0.\nAnswer: 0\n",
+          "predicted": 0,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 8 + 0?",
+      "target": 8,
+      "greedy_completion": " 8 + 0 = 8.\nAnswer: 8\n",
+      "greedy_predicted": 8,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 8 + 0 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 8 + 0 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 8 + 0 = 8.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 8 + 0 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 6 + 3?",
+      "target": 9,
+      "greedy_completion": " 6 + 3 = 9.\nAnswer: 9\n",
+      "greedy_predicted": 9,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 3 = 9.\nAnswer: 9\n",
+          "predicted": 9,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 6 + 0?",
+      "target": 6,
+      "greedy_completion": " 6 + 0 = 6.\nAnswer: 6\n",
+      "greedy_predicted": 6,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 6 + 0 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 0 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 0 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 6 + 0 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 8 + 3?",
+      "target": 11,
+      "greedy_completion": " 8 + 3 = 11.\nAnswer: 11\n",
+      "greedy_predicted": 11,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 8 + 3 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 8 + 3 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 8 + 3 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 8 + 3 = 10.\nAnswer: 10\n",
+          "predicted": 10,
+          "reward": 0.05,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "What is 7 + 7?",
+      "target": 14,
+      "greedy_completion": " 7 + 7 = 15.\nAnswer: 15\n",
+      "greedy_predicted": 15,
+      "greedy_correct": false,
+      "samples": [
+        {
+          "completion": " 7 + 7 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 7 + 7 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 7 + 7 = 15.\nAnswer: 15\n",
+          "predicted": 15,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 7 + 7 = 14.\nAnswer: 14\n",
+          "predicted": 14,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 8 + 3?",
+      "target": 11,
+      "greedy_completion": " 8 + 3 = 11.\nAnswer: 11\n",
+      "greedy_predicted": 11,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 8 + 3 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 8 + 3 = 10.\nAnswer: 10\n",
+          "predicted": 10,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 8 + 3 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 8 + 3 = 11.\nAnswer: 11\n",
+          "predicted": 11,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 5 + 3?",
+      "target": 8,
+      "greedy_completion": " 5 + 3 = 8.\nAnswer: 8\n",
+      "greedy_predicted": 8,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 5 + 3 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 5 + 3 = 6.\nAnswer: 6\n",
+          "predicted": 6,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 5 + 3 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 5 + 3 = 8.\nAnswer: 8\n",
+          "predicted": 8,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

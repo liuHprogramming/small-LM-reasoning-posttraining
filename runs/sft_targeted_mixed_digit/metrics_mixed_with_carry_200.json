@@ -1,0 +1,148 @@
+{
+  "accuracy": 0.525,
+  "correct": 105,
+  "total": 200,
+  "parse_failures": 0,
+  "samples": [
+    {
+      "question": "What is 65 + 6?",
+      "target": 71,
+      "predicted": 71,
+      "correct": true,
+      "completion": " 65 + 6 = 71.\nAnswer: 71\n"
+    },
+    {
+      "question": "What is 6 + 97?",
+      "target": 103,
+      "predicted": 93,
+      "correct": false,
+      "completion": " 6 + 97 = 93.\nAnswer: 93\n"
+    },
+    {
+      "question": "What is 73 + 7?",
+      "target": 80,
+      "predicted": 80,
+      "correct": true,
+      "completion": " 73 + 7 = 80.\nAnswer: 80\n"
+    },
+    {
+      "question": "What is 39 + 5?",
+      "target": 44,
+      "predicted": 34,
+      "correct": false,
+      "completion": " 39 + 5 = 34.\nAnswer: 34\n"
+    },
+    {
+      "question": "What is 47 + 7?",
+      "target": 54,
+      "predicted": 53,
+      "correct": false,
+      "completion": " 47 + 7 = 53.\nAnswer: 53\n"
+    },
+    {
+      "question": "What is 64 + 8?",
+      "target": 72,
+      "predicted": 72,
+      "correct": true,
+      "completion": " 64 + 8 = 72.\nAnswer: 72\n"
+    },
+    {
+      "question": "What is 3 + 48?",
+      "target": 51,
+      "predicted": 51,
+      "correct": true,
+      "completion": " 3 + 48 = 51.\nAnswer: 51\n"
+    },
+    {
+      "question": "What is 7 + 74?",
+      "target": 81,
+      "predicted": 81,
+      "correct": true,
+      "completion": " 7 + 74 = 81.\nAnswer: 81\n"
+    },
+    {
+      "question": "What is 23 + 8?",
+      "target": 31,
+      "predicted": 21,
+      "correct": false,
+      "completion": " 23 + 8 = 21.\nAnswer: 21\n"
+    },
+    {
+      "question": "What is 85 + 9?",
+      "target": 94,
+      "predicted": 94,
+      "correct": true,
+      "completion": " 85 + 9 = 94.\nAnswer: 94\n"
+    },
+    {
+      "question": "What is 8 + 39?",
+      "target": 47,
+      "predicted": 37,
+      "correct": false,
+      "completion": " 8 + 39 = 37.\nAnswer: 37\n"
+    },
+    {
+      "question": "What is 26 + 8?",
+      "target": 34,
+      "predicted": 24,
+      "correct": false,
+      "completion": " 26 + 8 = 24.\nAnswer: 24\n"
+    },
+    {
+      "question": "What is 8 + 36?",
+      "target": 44,
+      "predicted": 34,
+      "correct": false,
+      "completion": " 8 + 36 = 34.\nAnswer: 34\n"
+    },
+    {
+      "question": "What is 8 + 62?",
+      "target": 70,
+      "predicted": 70,
+      "correct": true,
+      "completion": " 8 + 62 = 70.\nAnswer: 70\n"
+    },
+    {
+      "question": "What is 79 + 8?",
+      "target": 87,
+      "predicted": 85,
+      "correct": false,
+      "completion": " 79 + 8 = 85.\nAnswer: 85\n"
+    },
+    {
+      "question": "What is 9 + 52?",
+      "target": 61,
+      "predicted": 61,
+      "correct": true,
+      "completion": " 9 + 52 = 61.\nAnswer: 61\n"
+    },
+    {
+      "question": "What is 8 + 84?",
+      "target": 92,
+      "predicted": 90,
+      "correct": false,
+      "completion": " 8 + 84 = 90.\nAnswer: 90\n"
+    },
+    {
+      "question": "What is 9 + 33?",
+      "target": 42,
+      "predicted": 32,
+      "correct": false,
+      "completion": " 9 + 33 = 32.\nAnswer: 32\n"
+    },
+    {
+      "question": "What is 68 + 4?",
+      "target": 72,
+      "predicted": 72,
+      "correct": true,
+      "completion": " 68 + 4 = 72.\nAnswer: 72\n"
+    },
+    {
+      "question": "What is 4 + 59?",
+      "target": 63,
+      "predicted": 53,
+      "correct": false,
+      "completion": " 4 + 59 = 53.\nAnswer: 53\n"
+    }
+  ]
+}

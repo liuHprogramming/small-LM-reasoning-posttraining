@@ -1,0 +1,148 @@
+{
+  "accuracy": 0.896,
+  "correct": 448,
+  "total": 500,
+  "parse_failures": 0,
+  "samples": [
+    {
+      "question": "What is 30 + 75?",
+      "target": 105,
+      "predicted": 105,
+      "correct": true,
+      "completion": " 30 + 75 = 105.\nAnswer: 105\n"
+    },
+    {
+      "question": "What is 69 + 16?",
+      "target": 85,
+      "predicted": 85,
+      "correct": true,
+      "completion": " 69 + 16 = 85.\nAnswer: 85\n"
+    },
+    {
+      "question": "What is 47 + 77?",
+      "target": 124,
+      "predicted": 124,
+      "correct": true,
+      "completion": " 47 + 77 = 124.\nAnswer: 124\n"
+    },
+    {
+      "question": "What is 60 + 80?",
+      "target": 140,
+      "predicted": 130,
+      "correct": false,
+      "completion": " 60 + 80 = 130.\nAnswer: 130\n"
+    },
+    {
+      "question": "What is 74 + 8?",
+      "target": 82,
+      "predicted": 82,
+      "correct": true,
+      "completion": " 74 + 8 = 82.\nAnswer: 82\n"
+    },
+    {
+      "question": "What is 77 + 1?",
+      "target": 78,
+      "predicted": 88,
+      "correct": false,
+      "completion": " 77 + 1 = 88.\nAnswer: 88\n"
+    },
+    {
+      "question": "What is 60 + 33?",
+      "target": 93,
+      "predicted": 93,
+      "correct": true,
+      "completion": " 60 + 33 = 93.\nAnswer: 93\n"
+    },
+    {
+      "question": "What is 70 + 29?",
+      "target": 99,
+      "predicted": 99,
+      "correct": true,
+      "completion": " 70 + 29 = 99.\nAnswer: 99\n"
+    },
+    {
+      "question": "What is 24 + 91?",
+      "target": 115,
+      "predicted": 115,
+      "correct": true,
+      "completion": " 24 + 91 = 115.\nAnswer: 115\n"
+    },
+    {
+      "question": "What is 60 + 69?",
+      "target": 129,
+      "predicted": 129,
+      "correct": true,
+      "completion": " 60 + 69 = 129.\nAnswer: 129\n"
+    },
+    {
+      "question": "What is 70 + 60?",
+      "target": 130,
+      "predicted": 130,
+      "correct": true,
+      "completion": " 70 + 60 = 130.\nAnswer: 130\n"
+    },
+    {
+      "question": "What is 50 + 81?",
+      "target": 131,
+      "predicted": 131,
+      "correct": true,
+      "completion": " 50 + 81 = 131.\nAnswer: 131\n"
+    },
+    {
+      "question": "What is 19 + 29?",
+      "target": 48,
+      "predicted": 48,
+      "correct": true,
+      "completion": " 19 + 29 = 48.\nAnswer: 48\n"
+    },
+    {
+      "question": "What is 81 + 19?",
+      "target": 100,
+      "predicted": 100,
+      "correct": true,
+      "completion": " 81 + 19 = 100.\nAnswer: 100\n"
+    },
+    {
+      "question": "What is 66 + 49?",
+      "target": 115,
+      "predicted": 115,
+      "correct": true,
+      "completion": " 66 + 49 = 115.\nAnswer: 115\n"
+    },
+    {
+      "question": "What is 94 + 1?",
+      "target": 95,
+      "predicted": 95,
+      "correct": true,
+      "completion": " 94 + 1 = 95.\nAnswer: 95\n"
+    },
+    {
+      "question": "What is 85 + 99?",
+      "target": 184,
+      "predicted": 184,
+      "correct": true,
+      "completion": " 85 + 99 = 184.\nAnswer: 184\n"
+    },
+    {
+      "question": "What is 8 + 20?",
+      "target": 28,
+      "predicted": 28,
+      "correct": true,
+      "completion": " 8 + 20 = 28.\nAnswer: 28\n"
+    },
+    {
+      "question": "What is 97 + 75?",
+      "target": 172,
+      "predicted": 172,
+      "correct": true,
+      "completion": " 97 + 75 = 172.\nAnswer: 172\n"
+    },
+    {
+      "question": "What is 5 + 38?",
+      "target": 43,
+      "predicted": 33,
+      "correct": false,
+      "completion": " 5 + 38 = 33.\nAnswer: 33\n"
+    }
+  ]
+}

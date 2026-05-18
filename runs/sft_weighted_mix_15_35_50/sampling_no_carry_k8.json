@@ -1,0 +1,1151 @@
+{
+  "pass_at_k": 0.95,
+  "greedy_accuracy": 0.84,
+  "mean_reward": 0.8218749999999977,
+  "parse_rate": 1.0,
+  "correct": 95,
+  "total": 100,
+  "k": 8,
+  "samples": [
+    {
+      "question": "What is 27 + 82?",
+      "target": 109,
+      "greedy_completion": " 27 + 82 = 109.\nAnswer: 109\n",
+      "greedy_predicted": 109,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 27 + 82 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 27 + 82 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 27 + 82 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 27 + 82 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 27 + 82 = 119.\nAnswer: 119\n",
+          "predicted": 119,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 27 + 82 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 27 + 82 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 27 + 82 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 25 + 73?",
+      "target": 98,
+      "greedy_completion": " 25 + 73 = 98.\nAnswer: 98\n",
+      "greedy_predicted": 98,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 73 = 98.\nAnswer: 98\n",
+          "predicted": 98,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 67 + 70?",
+      "target": 137,
+      "greedy_completion": " 67 + 70 = 137.\nAnswer: 137\n",
+      "greedy_predicted": 137,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 67 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 67 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 67 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 67 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 67 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 67 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 66 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 67 + 70 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 36 + 22?",
+      "target": 58,
+      "greedy_completion": " 36 + 22 = 58.\nAnswer: 58\n",
+      "greedy_predicted": 58,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 57\n",
+          "predicted": 57,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 58\n",
+          "predicted": 58,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 58\n",
+          "predicted": 58,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 58\n",
+          "predicted": 58,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 58\n",
+          "predicted": 58,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 58\n",
+          "predicted": 58,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 58\n",
+          "predicted": 58,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 36 + 22 = 58.\nAnswer: 58\n",
+          "predicted": 58,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 72 + 13?",
+      "target": 85,
+      "greedy_completion": " 72 + 13 = 85.\nAnswer: 85\n",
+      "greedy_predicted": 85,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 72 + 13 = 85.\nAnswer: 85\n",
+          "predicted": 85,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 87 + 10?",
+      "target": 97,
+      "greedy_completion": " 87 + 10 = 97.\nAnswer: 97\n",
+      "greedy_predicted": 97,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 87 + 10 = 97.\nAnswer: 97\n",
+          "predicted": 97,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 85 + 23?",
+      "target": 108,
+      "greedy_completion": " 85 + 23 = 108.\nAnswer: 108\n",
+      "greedy_predicted": 108,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 85 + 23 = 108.\nAnswer: 108\n",
+          "predicted": 108,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 85 + 23 = 118.\nAnswer: 118\n",
+          "predicted": 118,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 85 + 23 = 108.\nAnswer: 108\n",
+          "predicted": 108,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 85 + 23 = 118.\nAnswer: 118\n",
+          "predicted": 118,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 85 + 23 = 108.\nAnswer: 108\n",
+          "predicted": 108,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 85 + 23 = 118.\nAnswer: 118\n",
+          "predicted": 118,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 85 + 23 = 109.\nAnswer: 109\n",
+          "predicted": 109,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 85 + 23 = 108.\nAnswer: 108\n",
+          "predicted": 108,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 50 + 13?",
+      "target": 63,
+      "greedy_completion": " 50 + 13 = 63.\nAnswer: 63\n",
+      "greedy_predicted": 63,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 50 + 13 = 63.\nAnswer: 63\n",
+          "predicted": 63,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 12 + 13?",
+      "target": 25,
+      "greedy_completion": " 12 + 13 = 25.\nAnswer: 25\n",
+      "greedy_predicted": 25,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 13 = 25.\nAnswer: 25\n",
+          "predicted": 25,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 11 + 58?",
+      "target": 69,
+      "greedy_completion": " 11 + 58 = 79.\nAnswer: 79\n",
+      "greedy_predicted": 79,
+      "greedy_correct": false,
+      "samples": [
+        {
+          "completion": " 11 + 58 = 69.\nAnswer: 69\n",
+          "predicted": 69,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 11 + 58 = 69.\nAnswer: 69\n",
+          "predicted": 69,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 11 + 58 = 69.\nAnswer: 69\n",
+          "predicted": 69,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 11 + 58 = 79.\nAnswer: 79\n",
+          "predicted": 79,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 11 + 58 = 79.\nAnswer: 79\n",
+          "predicted": 79,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 11 + 58 = 79.\nAnswer: 79\n",
+          "predicted": 79,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 11 + 58 = 79.\nAnswer: 79\n",
+          "predicted": 79,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 11 + 58 = 69.\nAnswer: 69\n",
+          "predicted": 69,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 64 + 13?",
+      "target": 77,
+      "greedy_completion": " 64 + 13 = 77.\nAnswer: 77\n",
+      "greedy_predicted": 77,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 64 + 13 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 66 + 73?",
+      "target": 139,
+      "greedy_completion": " 66 + 73 = 149.\nAnswer: 149\n",
+      "greedy_predicted": 149,
+      "greedy_correct": false,
+      "samples": [
+        {
+          "completion": " 66 + 73 = 149.\nAnswer: 149\n",
+          "predicted": 149,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 66 + 73 = 149.\nAnswer: 149\n",
+          "predicted": 149,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 66 + 73 = 139.\nAnswer: 139\n",
+          "predicted": 139,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 66 + 73 = 149.\nAnswer: 149\n",
+          "predicted": 149,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 66 + 73 = 149.\nAnswer: 149\n",
+          "predicted": 149,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 66 + 73 = 149.\nAnswer: 149\n",
+          "predicted": 149,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 66 + 73 = 139.\nAnswer: 139\n",
+          "predicted": 139,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 66 + 73 = 149.\nAnswer: 149\n",
+          "predicted": 149,
+          "reward": 0.05,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "What is 80 + 39?",
+      "target": 119,
+      "greedy_completion": " 80 + 39 = 129.\nAnswer: 129\n",
+      "greedy_predicted": 129,
+      "greedy_correct": false,
+      "samples": [
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 80 + 39 = 129.\nAnswer: 129\n",
+          "predicted": 129,
+          "reward": 0.05,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "What is 12 + 63?",
+      "target": 75,
+      "greedy_completion": " 12 + 63 = 75.\nAnswer: 75\n",
+      "greedy_predicted": 75,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 12 + 63 = 75.\nAnswer: 75\n",
+          "predicted": 75,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 81 + 92?",
+      "target": 173,
+      "greedy_completion": " 81 + 92 = 173.\nAnswer: 173\n",
+      "greedy_predicted": 173,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 81 + 92 = 173.\nAnswer: 173\n",
+          "predicted": 173,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 22 + 33?",
+      "target": 55,
+      "greedy_completion": " 22 + 33 = 55.\nAnswer: 55\n",
+      "greedy_predicted": 55,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 22 + 33 = 55.\nAnswer: 55\n",
+          "predicted": 55,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 90 + 47?",
+      "target": 137,
+      "greedy_completion": " 90 + 47 = 137.\nAnswer: 137\n",
+      "greedy_predicted": 137,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 90 + 47 = 137.\nAnswer: 137\n",
+          "predicted": 137,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 25 + 52?",
+      "target": 77,
+      "greedy_completion": " 25 + 52 = 77.\nAnswer: 77\n",
+      "greedy_predicted": 77,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 25 + 52 = 77.\nAnswer: 77\n",
+          "predicted": 77,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 74 + 64?",
+      "target": 138,
+      "greedy_completion": " 74 + 64 = 148.\nAnswer: 148\n",
+      "greedy_predicted": 148,
+      "greedy_correct": false,
+      "samples": [
+        {
+          "completion": " 74 + 64 = 148.\nAnswer: 148\n",
+          "predicted": 148,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 64 = 148.\nAnswer: 148\n",
+          "predicted": 148,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 64 = 141.\nAnswer: 141\n",
+          "predicted": 141,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 64 = 148.\nAnswer: 148\n",
+          "predicted": 148,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 64 = 148.\nAnswer: 148\n",
+          "predicted": 148,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 64 = 138.\nAnswer: 138\n",
+          "predicted": 138,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 74 + 64 = 148.\nAnswer: 148\n",
+          "predicted": 148,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 64 = 138.\nAnswer: 138\n",
+          "predicted": 138,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "What is 74 + 95?",
+      "target": 169,
+      "greedy_completion": " 74 + 95 = 169.\nAnswer: 169\n",
+      "greedy_predicted": 169,
+      "greedy_correct": true,
+      "samples": [
+        {
+          "completion": " 74 + 95 = 179.\nAnswer: 179\n",
+          "predicted": 179,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 95 = 169.\nAnswer: 169\n",
+          "predicted": 169,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 74 + 95 = 179.\nAnswer: 179\n",
+          "predicted": 179,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 95 = 169.\nAnswer: 169\n",
+          "predicted": 169,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 74 + 95 = 169.\nAnswer: 169\n",
+          "predicted": 169,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 74 + 95 = 169.\nAnswer: 169\n",
+          "predicted": 169,
+          "reward": 1.0,
+          "correct": true
+        },
+        {
+          "completion": " 74 + 95 = 179.\nAnswer: 179\n",
+          "predicted": 179,
+          "reward": 0.05,
+          "correct": false
+        },
+        {
+          "completion": " 74 + 95 = 169.\nAnswer: 169\n",
+          "predicted": 169,
+          "reward": 1.0,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

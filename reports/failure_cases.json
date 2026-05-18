@@ -1,0 +1,374 @@
+[
+  {
+    "question": "What is 97 + 8?",
+    "target": 105,
+    "category": "mixed digit, carry, sum >= 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 185,
+        "correct": false,
+        "completion": " + 8 + 88 = 185.\nAnswer: 185\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 95,
+        "correct": false,
+        "completion": " 97 + 8 = 95.\nAnswer: 95\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 95,
+        "correct": false,
+        "completion": " 97 + 8 = 95.\nAnswer: 95\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 95,
+        "correct": false,
+        "completion": " 97 + 8 = 95.\nAnswer: 95\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 62 + 3?",
+    "target": 65,
+    "category": "mixed digit, no carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 95,
+        "correct": false,
+        "completion": " + 3 + 33 = 95.\nAnswer: 95\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 65,
+        "correct": true,
+        "completion": " 62 + 3 = 65.\nAnswer: 65\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 65,
+        "correct": true,
+        "completion": " 62 + 3 = 65.\nAnswer: 65\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 65,
+        "correct": true,
+        "completion": " 62 + 3 = 65.\nAnswer: 65\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 3 + 83?",
+    "target": 86,
+    "category": "mixed digit, no carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 69,
+        "correct": false,
+        "completion": " + 3 + 33 = 69.\nAnswer: 69\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 96,
+        "correct": false,
+        "completion": " 3 + 83 = 96.\nAnswer: 96\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 96,
+        "correct": false,
+        "completion": " 3 + 83 = 96.\nAnswer: 96\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 95,
+        "correct": false,
+        "completion": " 3 + 83 = 95.\nAnswer: 95\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 2 + 53?",
+    "target": 55,
+    "category": "mixed digit, no carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 58,
+        "correct": false,
+        "completion": " + 3 + 33 = 58.\nAnswer: 58\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 45,
+        "correct": false,
+        "completion": " 2 + 43 = 45.\nAnswer: 45\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 65,
+        "correct": false,
+        "completion": " 2 + 63 = 65.\nAnswer: 65\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 65,
+        "correct": false,
+        "completion": " 2 + 63 = 65.\nAnswer: 65\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 7 + 61?",
+    "target": 68,
+    "category": "mixed digit, no carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 77,
+        "correct": false,
+        "completion": " + 1 + 1 = 277.\nAnswer: 77\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 78,
+        "correct": false,
+        "completion": " 7 + 61 = 78.\nAnswer: 78\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 72,
+        "correct": false,
+        "completion": " 7 + 61 = 72.\nAnswer: 72\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 72,
+        "correct": false,
+        "completion": " 7 + 61 = 72.\nAnswer: 72\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 3 + 29?",
+    "target": 32,
+    "category": "mixed digit, carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 138,
+        "correct": false,
+        "completion": " + 9 + 99 = 138.\nAnswer: 138\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 32,
+        "correct": true,
+        "completion": " 3 + 39 = 32.\nAnswer: 32\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 51,
+        "correct": false,
+        "completion": " 3 + 49 = 51.\nAnswer: 51\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 51,
+        "correct": false,
+        "completion": " 3 + 49 = 51.\nAnswer: 51\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 4 + 86?",
+    "target": 90,
+    "category": "mixed digit, carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 88,
+        "correct": false,
+        "completion": " + 6 + 6 1 688.\nAnswer: 88\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 80,
+        "correct": false,
+        "completion": " 4 + 86 = 80.\nAnswer: 80\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 80,
+        "correct": false,
+        "completion": " 4 + 86 = 80.\nAnswer: 80\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 80,
+        "correct": false,
+        "completion": " 4 + 86 = 80.\nAnswer: 80\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 9 + 10?",
+    "target": 19,
+    "category": "mixed digit, no carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 98,
+        "correct": false,
+        "completion": " 9 9 + 09 = 98.\nAnswer: 98\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 19,
+        "correct": true,
+        "completion": " 9 + 10 = 19.\nAnswer: 19\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 19,
+        "correct": true,
+        "completion": " 9 + 10 = 19.\nAnswer: 19\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 19,
+        "correct": true,
+        "completion": " 9 + 10 = 19.\nAnswer: 19\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 37 + 8?",
+    "target": 45,
+    "category": "mixed digit, carry, sum < 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 125,
+        "correct": false,
+        "completion": " + 8 + 88 = 125.\nAnswer: 125\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 35,
+        "correct": false,
+        "completion": " 37 + 8 = 35.\nAnswer: 35\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 55,
+        "correct": false,
+        "completion": " 37 + 8 = 55.\nAnswer: 55\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 35,
+        "correct": false,
+        "completion": " 37 + 8 = 35.\nAnswer: 35\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 83 + 48?",
+    "target": 131,
+    "category": "two digit, carry, sum >= 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 141,
+        "correct": false,
+        "completion": " 83 + 48 = 141.\nAnswer: 141\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 121,
+        "correct": false,
+        "completion": " 83 + 48 = 121.\nAnswer: 121\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 121,
+        "correct": false,
+        "completion": " 83 + 48 = 121.\nAnswer: 121\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 121,
+        "correct": false,
+        "completion": " 83 + 48 = 121.\nAnswer: 121\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 47 + 62?",
+    "target": 109,
+    "category": "two digit, no carry, sum >= 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 119,
+        "correct": false,
+        "completion": " 47 + 62 = 119.\nAnswer: 119\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 119,
+        "correct": false,
+        "completion": " 47 + 62 = 119.\nAnswer: 119\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 109,
+        "correct": true,
+        "completion": " 47 + 62 = 109.\nAnswer: 109\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 109,
+        "correct": true,
+        "completion": " 47 + 62 = 109.\nAnswer: 109\n"
+      }
+    ]
+  },
+  {
+    "question": "What is 65 + 44?",
+    "target": 109,
+    "category": "two digit, no carry, sum >= 100",
+    "predictions": [
+      {
+        "model": "Old curriculum continuation",
+        "predicted": 119,
+        "correct": false,
+        "completion": " 65 + 44 = 119.\nAnswer: 119\n"
+      },
+      {
+        "model": "Targeted mixed-digit SFT",
+        "predicted": 109,
+        "correct": true,
+        "completion": " 65 + 44 = 109.\nAnswer: 109\n"
+      },
+      {
+        "model": "KL-RL polish beta=0.05",
+        "predicted": 109,
+        "correct": true,
+        "completion": " 65 + 44 = 109.\nAnswer: 109\n"
+      },
+      {
+        "model": "KL-RL + copy penalty",
+        "predicted": 109,
+        "correct": true,
+        "completion": " 65 + 44 = 109.\nAnswer: 109\n"
+      }
+    ]
+  }
+]

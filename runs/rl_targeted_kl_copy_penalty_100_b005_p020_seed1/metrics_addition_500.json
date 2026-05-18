@@ -1,0 +1,148 @@
+{
+  "accuracy": 0.9,
+  "correct": 450,
+  "total": 500,
+  "parse_failures": 0,
+  "samples": [
+    {
+      "question": "What is 7 + 11?",
+      "target": 18,
+      "predicted": 28,
+      "correct": false,
+      "completion": " 7 +  1 = 28.\nAnswer: 28\n"
+    },
+    {
+      "question": "What is 10 + 46?",
+      "target": 56,
+      "predicted": 56,
+      "correct": true,
+      "completion": " 10 + 46 = 56.\nAnswer: 56\n"
+    },
+    {
+      "question": "What is 21 + 94?",
+      "target": 115,
+      "predicted": 115,
+      "correct": true,
+      "completion": " 21 + 94 = 115.\nAnswer: 115\n"
+    },
+    {
+      "question": "What is 85 + 39?",
+      "target": 124,
+      "predicted": 124,
+      "correct": true,
+      "completion": " 85 + 39 = 124.\nAnswer: 124\n"
+    },
+    {
+      "question": "What is 32 + 77?",
+      "target": 109,
+      "predicted": 109,
+      "correct": true,
+      "completion": " 32 + 77 = 109.\nAnswer: 109\n"
+    },
+    {
+      "question": "What is 27 + 77?",
+      "target": 104,
+      "predicted": 104,
+      "correct": true,
+      "completion": " 27 + 77 = 104.\nAnswer: 104\n"
+    },
+    {
+      "question": "What is 4 + 74?",
+      "target": 78,
+      "predicted": 78,
+      "correct": true,
+      "completion": " 4 + 74 = 78.\nAnswer: 78\n"
+    },
+    {
+      "question": "What is 87 + 20?",
+      "target": 107,
+      "predicted": 107,
+      "correct": true,
+      "completion": " 87 + 20 = 107.\nAnswer: 107\n"
+    },
+    {
+      "question": "What is 55 + 81?",
+      "target": 136,
+      "predicted": 136,
+      "correct": true,
+      "completion": " 55 + 81 = 136.\nAnswer: 136\n"
+    },
+    {
+      "question": "What is 50 + 92?",
+      "target": 142,
+      "predicted": 142,
+      "correct": true,
+      "completion": " 50 + 92 = 142.\nAnswer: 142\n"
+    },
+    {
+      "question": "What is 65 + 47?",
+      "target": 112,
+      "predicted": 112,
+      "correct": true,
+      "completion": " 65 + 47 = 112.\nAnswer: 112\n"
+    },
+    {
+      "question": "What is 69 + 56?",
+      "target": 125,
+      "predicted": 125,
+      "correct": true,
+      "completion": " 69 + 56 = 125.\nAnswer: 125\n"
+    },
+    {
+      "question": "What is 64 + 34?",
+      "target": 98,
+      "predicted": 98,
+      "correct": true,
+      "completion": " 64 + 34 = 98.\nAnswer: 98\n"
+    },
+    {
+      "question": "What is 4 + 3?",
+      "target": 7,
+      "predicted": 7,
+      "correct": true,
+      "completion": " 4 + 3 = 7.\nAnswer: 7\n"
+    },
+    {
+      "question": "What is 46 + 59?",
+      "target": 105,
+      "predicted": 105,
+      "correct": true,
+      "completion": " 46 + 59 = 105.\nAnswer: 105\n"
+    },
+    {
+      "question": "What is 40 + 48?",
+      "target": 88,
+      "predicted": 88,
+      "correct": true,
+      "completion": " 40 + 48 = 88.\nAnswer: 88\n"
+    },
+    {
+      "question": "What is 54 + 67?",
+      "target": 121,
+      "predicted": 121,
+      "correct": true,
+      "completion": " 54 + 67 = 121.\nAnswer: 121\n"
+    },
+    {
+      "question": "What is 21 + 71?",
+      "target": 92,
+      "predicted": 92,
+      "correct": true,
+      "completion": " 21 + 71 = 92.\nAnswer: 92\n"
+    },
+    {
+      "question": "What is 22 + 30?",
+      "target": 52,
+      "predicted": 52,
+      "correct": true,
+      "completion": " 22 + 30 = 52.\nAnswer: 52\n"
+    },
+    {
+      "question": "What is 29 + 3?",
+      "target": 32,
+      "predicted": 32,
+      "correct": true,
+      "completion": " 29 + 3 = 32.\nAnswer: 32\n"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "accuracy": 0.06,
+  "correct": 12,
+  "total": 200,
+  "parse_failures": 0,
+  "samples": [
+    {
+      "question": "What is 18 + 42?",
+      "target": 60,
+      "predicted": 55,
+      "correct": false,
+      "completion": " 18 + 42 = 55.\nAnswer: 55\n"
+    },
+    {
+      "question": "What is 93 + 58?",
+      "target": 151,
+      "predicted": 143,
+      "correct": false,
+      "completion": " 93 + 58 = 143.\nAnswer: 143\n"
+    },
+    {
+      "question": "What is 59 + 65?",
+      "target": 124,
+      "predicted": 123,
+      "correct": false,
+      "completion": " 59 + 65 = 123.\nAnswer: 123\n"
+    },
+    {
+      "question": "What is 99 + 67?",
+      "target": 166,
+      "predicted": 163,
+      "correct": false,
+      "completion": " 99 + 67 = 163.\nAnswer: 163\n"
+    },
+    {
+      "question": "What is 44 + 39?",
+      "target": 83,
+      "predicted": 75,
+      "correct": false,
+      "completion": " 44 + 39 = 75.\nAnswer: 75\n"
+    },
+    {
+      "question": "What is 93 + 79?",
+      "target": 172,
+      "predicted": 173,
+      "correct": false,
+      "completion": " 93 + 79 = 173.\nAnswer: 173\n"
+    },
+    {
+      "question": "What is 97 + 37?",
+      "target": 134,
+      "predicted": 137,
+      "correct": false,
+      "completion": " 97 + 37 = 137.\nAnswer: 137\n"
+    },
+    {
+      "question": "What is 77 + 38?",
+      "target": 115,
+      "predicted": 113,
+      "correct": false,
+      "completion": " 77 + 38 = 113.\nAnswer: 113\n"
+    },
+    {
+      "question": "What is 54 + 39?",
+      "target": 93,
+      "predicted": 86,
+      "correct": false,
+      "completion": " 54 + 39 = 86.\nAnswer: 86\n"
+    },
+    {
+      "question": "What is 96 + 38?",
+      "target": 134,
+      "predicted": 137,
+      "correct": false,
+      "completion": " 96 + 38 = 137.\nAnswer: 137\n"
+    },
+    {
+      "question": "What is 68 + 47?",
+      "target": 115,
+      "predicted": 113,
+      "correct": false,
+      "completion": " 68 + 47 = 113.\nAnswer: 113\n"
+    },
+    {
+      "question": "What is 34 + 48?",
+      "target": 82,
+      "predicted": 75,
+      "correct": false,
+      "completion": " 34 + 48 = 75.\nAnswer: 75\n"
+    },
+    {
+      "question": "What is 46 + 85?",
+      "target": 131,
+      "predicted": 125,
+      "correct": false,
+      "completion": " 46 + 85 = 125.\nAnswer: 125\n"
+    },
+    {
+      "question": "What is 96 + 57?",
+      "target": 153,
+      "predicted": 147,
+      "correct": false,
+      "completion": " 96 + 57 = 147.\nAnswer: 147\n"
+    },
+    {
+      "question": "What is 15 + 49?",
+      "target": 64,
+      "predicted": 66,
+      "correct": false,
+      "completion": " 15 + 49 = 66.\nAnswer: 66\n"
+    },
+    {
+      "question": "What is 88 + 85?",
+      "target": 173,
+      "predicted": 175,
+      "correct": false,
+      "completion": " 88 + 85 = 175.\nAnswer: 175\n"
+    },
+    {
+      "question": "What is 39 + 11?",
+      "target": 50,
+      "predicted": 56,
+      "correct": false,
+      "completion": " 39 + 11 = 56.\nAnswer: 56\n"
+    },
+    {
+      "question": "What is 35 + 79?",
+      "target": 114,
+      "predicted": 103,
+      "correct": false,
+      "completion": " 35 + 79 = 103.\nAnswer: 103\n"
+    },
+    {
+      "question": "What is 55 + 68?",
+      "target": 123,
+      "predicted": 123,
+      "correct": true,
+      "completion": " 55 + 68 = 123.\nAnswer: 123\n"
+    },
+    {
+      "question": "What is 75 + 26?",
+      "target": 101,
+      "predicted": 95,
+      "correct": false,
+      "completion": " 75 + 26 = 95.\nAnswer: 95\n"
+    }
+  ]
+}

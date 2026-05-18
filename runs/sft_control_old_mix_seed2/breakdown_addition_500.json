@@ -1,0 +1,256 @@
+{
+  "total": 500,
+  "correct": 401,
+  "accuracy": 0.802,
+  "parse_failures": 0,
+  "buckets": {
+    "all": {
+      "total": 500,
+      "correct": 401,
+      "accuracy": 0.802,
+      "mean_abs_error": 8.77
+    },
+    "single_digit": {
+      "total": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "mean_abs_error": 0.0
+    },
+    "sum_ge_100": {
+      "total": 248,
+      "correct": 240,
+      "accuracy": 0.967741935483871,
+      "mean_abs_error": 1.2379032258064515
+    },
+    "sum_lt_100": {
+      "total": 252,
+      "correct": 161,
+      "accuracy": 0.6388888888888888,
+      "mean_abs_error": 16.182539682539684
+    },
+    "two_digit_no_carry": {
+      "total": 277,
+      "correct": 228,
+      "accuracy": 0.8231046931407943,
+      "mean_abs_error": 5.844765342960288
+    },
+    "two_digit_with_carry": {
+      "total": 219,
+      "correct": 169,
+      "accuracy": 0.771689497716895,
+      "mean_abs_error": 12.63013698630137
+    }
+  },
+  "samples": [
+    {
+      "question": "What is 74 + 8?",
+      "target": 82,
+      "predicted": 162,
+      "correct": false,
+      "completion": " + 8 + 88 = 162.\nAnswer: 162\n"
+    },
+    {
+      "question": "What is 77 + 1?",
+      "target": 78,
+      "predicted": 88,
+      "correct": false,
+      "completion": " + 1 + 15 = 88.\nAnswer: 88\n"
+    },
+    {
+      "question": "What is 94 + 1?",
+      "target": 95,
+      "predicted": 107,
+      "correct": false,
+      "completion": " 1 1 + 15 = 107.\nAnswer: 107\n"
+    },
+    {
+      "question": "What is 8 + 20?",
+      "target": 28,
+      "predicted": 86,
+      "correct": false,
+      "completion": " 8 8 + 08 = 86.\nAnswer: 86\n"
+    },
+    {
+      "question": "What is 5 + 38?",
+      "target": 43,
+      "predicted": 136,
+      "correct": false,
+      "completion": " + 8 + 88 = 136.\nAnswer: 136\n"
+    },
+    {
+      "question": "What is 99 + 3?",
+      "target": 102,
+      "predicted": 132,
+      "correct": false,
+      "completion": " + 3 + 39 = 132.\nAnswer: 132\n"
+    },
+    {
+      "question": "What is 4 + 17?",
+      "target": 21,
+      "predicted": 114,
+      "correct": false,
+      "completion": " + 7 + 77 = 114.\nAnswer: 114\n"
+    },
+    {
+      "question": "What is 3 + 35?",
+      "target": 38,
+      "predicted": 90,
+      "correct": false,
+      "completion": " 7 5 + 55 = 90.\nAnswer: 90\n"
+    },
+    {
+      "question": "What is 89 + 41?",
+      "target": 130,
+      "predicted": 120,
+      "correct": false,
+      "completion": " 89 + 41 = 120.\nAnswer: 120\n"
+    },
+    {
+      "question": "What is 8 + 61?",
+      "target": 69,
+      "predicted": 91,
+      "correct": false,
+      "completion": " + 1 + 10 = 91.\nAnswer: 91\n"
+    },
+    {
+      "question": "What is 8 + 52?",
+      "target": 60,
+      "predicted": 104,
+      "correct": false,
+      "completion": " + 2 + 22 = 104.\nAnswer: 104\n"
+    },
+    {
+      "question": "What is 19 + 2?",
+      "target": 21,
+      "predicted": 41,
+      "correct": false,
+      "completion": " + 2 + 20 = 41.\nAnswer: 41\n"
+    },
+    {
+      "question": "What is 15 + 5?",
+      "target": 20,
+      "predicted": 70,
+      "correct": false,
+      "completion": " 5 5 + 55 = 70.\nAnswer: 70\n"
+    },
+    {
+      "question": "What is 97 + 5?",
+      "target": 102,
+      "predicted": 152,
+      "correct": false,
+      "completion": " 5 5 + 55 = 152.\nAnswer: 152\n"
+    },
+    {
+      "question": "What is 4 + 39?",
+      "target": 43,
+      "predicted": 148,
+      "correct": false,
+      "completion": " + 9 + 99 = 148.\nAnswer: 148\n"
+    },
+    {
+      "question": "What is 68 + 4?",
+      "target": 72,
+      "predicted": 102,
+      "correct": false,
+      "completion": " + 4 + 48 = 102.\nAnswer: 102\n"
+    },
+    {
+      "question": "What is 88 + 5?",
+      "target": 93,
+      "predicted": 143,
+      "correct": false,
+      "completion": " + 5 + 56 = 143.\nAnswer: 143\n"
+    },
+    {
+      "question": "What is 43 + 1?",
+      "target": 44,
+      "predicted": 56,
+      "correct": false,
+      "completion": " + 1 + 15 = 56.\nAnswer: 56\n"
+    },
+    {
+      "question": "What is 40 + 2?",
+      "target": 42,
+      "predicted": 62,
+      "correct": false,
+      "completion": " + 2 + 20 = 62.\nAnswer: 62\n"
+    },
+    {
+      "question": "What is 17 + 7?",
+      "target": 24,
+      "predicted": 94,
+      "correct": false,
+      "completion": " 7 7 + 77 = 94.\nAnswer: 94\n"
+    },
+    {
+      "question": "What is 2 + 75?",
+      "target": 77,
+      "predicted": 80,
+      "correct": false,
+      "completion": " 7 5 + 55 = 80.\nAnswer: 80\n"
+    },
+    {
+      "question": "What is 7 + 86?",
+      "target": 93,
+      "predicted": 14,
+      "correct": false,
+      "completion": " + 6 + 66 = 14.\nAnswer: 14\n"
+    },
+    {
+      "question": "What is 2 + 47?",
+      "target": 49,
+      "predicted": 104,
+      "correct": false,
+      "completion": " + 7 + 77 = 104.\nAnswer: 104\n"
+    },
+    {
+      "question": "What is 98 + 3?",
+      "target": 101,
+      "predicted": 136,
+      "correct": false,
+      "completion": " + 3 + 38 = 136.\nAnswer: 136\n"
+    },
+    {
+      "question": "What is 15 + 4?",
+      "target": 19,
+      "predicted": 59,
+      "correct": false,
+      "completion": " + 4 + 44 = 59.\nAnswer: 59\n"
+    },
+    {
+      "question": "What is 52 + 4?",
+      "target": 56,
+      "predicted": 96,
+      "correct": false,
+      "completion": " 8 4 + 42 = 96.\nAnswer: 96\n"
+    },
+    {
+      "question": "What is 28 + 4?",
+      "target": 32,
+      "predicted": 72,
+      "correct": false,
+      "completion": " + 4 + 48 = 72.\nAnswer: 72\n"
+    },
+    {
+      "question": "What is 8 + 75?",
+      "target": 83,
+      "predicted": 140,
+      "correct": false,
+      "completion": " + 5 + 55 = 140.\nAnswer: 140\n"
+    },
+    {
+      "question": "What is 31 + 5?",
+      "target": 36,
+      "predicted": 86,
+      "correct": false,
+      "completion": " 7 5 + 55 = 86.\nAnswer: 86\n"
+    },
+    {
+      "question": "What is 4 + 88?",
+      "target": 92,
+      "predicted": 136,
+      "correct": false,
+      "completion": " + 8 + 88 = 136.\nAnswer: 136\n"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+  <text x="24.0" y="38.0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2424">Accuracy by Error Slice</text>
+  <line x1="80" y1="370" x2="948" y2="370" stroke="#222" stroke-width="1"/>
+  <line x1="80" y1="370.0" x2="948" y2="370.0" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="374.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">0%</text>
+  <line x1="80" y1="310.4" x2="948" y2="310.4" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="314.4" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">20%</text>
+  <line x1="80" y1="250.8" x2="948" y2="250.8" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="254.8" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">40%</text>
+  <line x1="80" y1="191.2" x2="948" y2="191.2" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="195.2" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">60%</text>
+  <line x1="80" y1="131.6" x2="948" y2="131.6" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="135.6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">80%</text>
+  <line x1="80" y1="72.0" x2="948" y2="72.0" stroke="#ddd" stroke-width="1"/>
+  <text x="68.0" y="76.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#1f2424">100%</text>
+  <rect x="151.7" y="176.9" width="42.0" height="193.1" fill="#2f6f73"/>
+  <text x="172.7" y="169.9" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">64.8%</text>
+  <rect x="203.7" y="115.5" width="42.0" height="254.5" fill="#a83f39"/>
+  <text x="224.7" y="108.5" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">85.4%</text>
+  <rect x="255.7" y="112.6" width="42.0" height="257.4" fill="#4f5f99"/>
+  <text x="276.7" y="105.6" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">86.4%</text>
+  <text x="224.7" y="398.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2424">sum &lt; 100</text>
+  <rect x="441.0" y="82.6" width="42.0" height="287.4" fill="#2f6f73"/>
+  <text x="462.0" y="75.6" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">96.4%</text>
+  <rect x="493.0" y="101.6" width="42.0" height="268.4" fill="#a83f39"/>
+  <text x="514.0" y="94.6" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">90.1%</text>
+  <rect x="545.0" y="86.7" width="42.0" height="283.3" fill="#4f5f99"/>
+  <text x="566.0" y="79.7" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">95.1%</text>
+  <text x="514.0" y="398.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2424">sum &gt;= 100</text>
+  <rect x="730.3" y="132.6" width="42.0" height="237.4" fill="#2f6f73"/>
+  <text x="751.3" y="125.6" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">79.7%</text>
+  <rect x="782.3" y="117.6" width="42.0" height="252.4" fill="#a83f39"/>
+  <text x="803.3" y="110.6" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">84.7%</text>
+  <rect x="834.3" y="110.3" width="42.0" height="259.7" fill="#4f5f99"/>
+  <text x="855.3" y="103.3" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#1f2424">87.2%</text>
+  <text x="803.3" y="398.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2424">with carry</text>
+  <rect x="80" y="420" width="14" height="14" fill="#2f6f73"/>
+  <text x="102.0" y="432.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1f2424">Old continuation</text>
+  <rect x="315" y="420" width="14" height="14" fill="#a83f39"/>
+  <text x="337.0" y="432.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1f2424">Targeted SFT</text>
+  <rect x="550" y="420" width="14" height="14" fill="#4f5f99"/>
+  <text x="572.0" y="432.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1f2424">KL-RL</text>
+</svg>

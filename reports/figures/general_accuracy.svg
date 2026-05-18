@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+  <text x="24.0" y="38.0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2424">General Addition Accuracy</text>
+  <line x1="190" y1="355" x2="880" y2="355" stroke="#222" stroke-width="1"/>
+  <text x="178.0" y="98.7" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#1f2424">Old curriculum continuation</text>
+  <rect x="190" y="70.0" width="556.6" height="44.2" fill="#2f6f73"/>
+  <text x="754.6" y="98.7" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1f2424">80.7%</text>
+  <text x="178.0" y="158.9" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#1f2424">Targeted mixed-digit SFT</text>
+  <rect x="190" y="130.2" width="605.4" height="44.2" fill="#a83f39"/>
+  <text x="803.4" y="158.9" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1f2424">87.7%</text>
+  <text x="178.0" y="219.1" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#1f2424">Unregularized RL polish</text>
+  <rect x="190" y="190.4" width="622.4" height="44.2" fill="#7b6b2f"/>
+  <text x="820.4" y="219.1" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1f2424">90.2%</text>
+  <text x="178.0" y="279.3" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#1f2424">KL-regularized RL polish</text>
+  <rect x="190" y="250.6" width="626.1" height="44.2" fill="#4f5f99"/>
+  <text x="824.1" y="279.3" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1f2424">90.7%</text>
+  <text x="178.0" y="339.5" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#1f2424">KL-RL + copy penalty</text>
+  <rect x="190" y="310.8" width="624.7" height="44.2" fill="#6b6f3f"/>
+  <text x="822.7" y="339.5" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1f2424">90.5%</text>
+</svg>
